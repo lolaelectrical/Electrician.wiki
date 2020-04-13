@@ -1,0 +1,7 @@
+[Electrical Safety Certificate London](http://www.lolaelectrical.co.uk/electrical-safety-certificate-london/)
+
+Electrical Safety Certificates in London are an essential part of electrical safety in the private rented sector. With landlords responsibilities requiring that all private rented properties have an electrical inspection if you do not have an electrical certificate now is the time to book an appointment with Lola Electrical http://www.lolaelectrical.co.uk/contact/ 
+
+Having an experienced London Electrician will enable a smoother process that’s completed to a professional standard. From the initial request, the completed electrical inspection to a full brake down of electrical certificates results Lola Electrical is experienced and can provide everything that you need to know http://www.lolaelectrical.co.uk/services-london/electrical-certificates-in-london/ 
+
+An electrical installation condition report has different fault codes depending of the severity of the fault found. Inexperienced electricians can code faults incorrectly which in turn can lead to electrical safety issues or money spent on non-essential electrical works. When faults have the correct coding, it enables informed decisions to be made to ensure compliance to the new electrical safety regulations fazed in from the 1st June 2020 https://www.lolaelectrical.co.uk/electrical-inspection-electrical-certificate/the-electrical-safety-standards-in-the-private-rented-sector-england-regulations-2020/
